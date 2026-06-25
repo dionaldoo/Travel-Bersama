@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #0099ff;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    margin-left: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px;
+    background: linear-gradient(to right, #00b4db, #0083b0);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.card {
+    width: 85%;
+    margin: 40px auto;
+    display: flex;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 45%;
+}
+
+.isi {
+    padding: 30px;
+}
+
+.isi h2 {
+    color: #0083b0;
+    margin-bottom: 15px;
+}
+
+.isi p {
+    text-align: justify;
+    line-height: 25px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0099ff;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background: #0066cc;
+}
+
+.fasilitas,
+.paket,
+.media {
+    width: 85%;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+.fasilitas h2,
+.paket h2,
+.media h2 {
+    text-align: center;
+    color: #0083b0;
+    margin-bottom: 25px;
+}
+
+.box {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.item,
+.paket-card {
+    width: 180px;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    margin: 10px;
+}
+
+.item h3 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.paket-card h3 {
+    color: #0099ff;
+    margin-bottom: 10px;
+}
+
+video {
+    display: block;
+    margin: 20px auto;
+    width: 70%;
+    border-radius: 10px;
+}
+
+audio {
+    display: block;
+    margin: 20px auto;
+}
+
+footer {
+    background: #0099ff;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
